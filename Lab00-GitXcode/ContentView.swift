@@ -15,6 +15,10 @@ struct ContentView: View {
             Text("Mi primer commit desde Xcode")
                 .font(.subheadline)
                 .foregroundColor(.gray)
+            
+            Text("Versión: Rama Manual")
+                .font(.caption)
+                .foregroundColor(.blue)
         }
         .padding()
     }
